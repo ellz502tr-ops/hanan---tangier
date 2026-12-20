@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حنان للطبخ والحلويات - طنجة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: '#5b1322',
+            burgundyDark: '#3c0b15',
+            gold: '#c59b43',
+            cream: '#faf6ef',
+            ink: '#241518'
+          },
+          fontFamily: {
+            sans: ['Cairo', 'system-ui', 'sans-serif'],
+            serif: ['Amiri', 'Cairo', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background-color: #faf6ef; color: #241518; overflow-x: hidden; }
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 18px 34px -14px rgba(91, 19, 34, 0.25); }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-cream">
+
+  <header id="top" class="sticky top-0 z-40 bg-burgundy text-cream border-b-2 border-gold shadow-md">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-full bg-burgundyDark border border-gold text-gold flex items-center justify-center font-serif font-bold">ح</div>
+        <div class="leading-tight">
+          <div class="text-sm sm:text-base font-extrabold">حنان للطبخ والحلويات</div>
+          <div class="text-[11px] text-gold font-semibold">طنجة، المغرب</div>
+        </div>
+      </a>
+      <a href="https://wa.me/212622596128" target="_blank" rel="noopener" class="bg-gold text-burgundyDark font-extrabold text-xs sm:text-sm px-3.5 py-2 rounded-xl flex items-center gap-2">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span dir="ltr">0622596128</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <p class="text-gold font-bold text-sm mb-2">طبخ مغربي أصيل وحلويات للمناسبات</p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-burgundy mb-4 leading-snug">
+        لمسات الشاف حنان على مائدتكم في طنجة
+      </h1>
+      <p class="text-ink/80 leading-relaxed mb-6">
+        نحضّر الأطباق المغربية والحلويات الراقية حسب الطلب بجودة عالية، مع إمكانية الطلب المباشر عبر واتساب.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#menu" class="bg-burgundy text-cream font-bold px-5 py-3 rounded-xl">تصفح القائمة</a>
+        <a href="https://wa.me/212622596128?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%AD%D9%86%D8%A7%D9%86%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%D8%A7%D8%AA" target="_blank" rel="noopener" class="border border-burgundy text-burgundy font-bold px-5 py-3 rounded-xl">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+    <div class="rounded-3xl overflow-hidden border-2 border-gold/60 shadow-lg bg-white">
+      <img src="1797717615613.jpg" alt="الشاف حنان للطبخ والحلويات" class="w-full h-80 sm:h-96 object-cover">
+    </div>
+  </section>
+
+  <section id="menu" class="max-w-7xl mx-auto px-4 pb-14">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-burgundy mb-6">قائمة الأطباق والحلويات</h2>
+    <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <footer class="bg-burgundy text-cream border-t-2 border-gold py-6 text-center text-sm">
+    <p class="font-bold">حنان للطبخ والحلويات - طنجة</p>
+    <p class="text-gold mt-1" dir="ltr">0622596128</p>
+  </footer>
+
+  <script>
+    const MENU_ITEMS = [
+      { id: 1, name: 'طبق رئيسي 1', file: '1797717617973.jpg' },
+      { id: 2, name: 'طبق رئيسي 2', file: '1797717620052.jpg' },
+      { id: 3, name: 'طبق رئيسي 3', file: '1797717627010.jpg' },
+      { id: 4, name: 'حلويات مغربية 1', file: '1797717629063.jpg' },
+      { id: 5, name: 'حلويات مغربية 2', file: '1797717630640.jpg' },
+      { id: 6, name: 'مقبلات ومناسبات', file: '1797717662149.jpg' },
+      { id: 7, name: 'بوكس ضيافة', file: '1797717715399.jpg' }
+    ];
+
+    const grid = document.getElementById('menu-grid');
+    grid.innerHTML = MENU_ITEMS.map(item => {
+      const msg = encodeURIComponent(`مرحباً حنان، أود الطلب: ${item.name}`);
+      return `
+        <article class="bg-white rounded-3xl border border-gold/50 overflow-hidden shadow-sm card-hover flex flex-col">
+          <div class="aspect-[4/3] bg-cream overflow-hidden">
+            <img src="${item.file}" alt="${item.name}" class="w-full h-full object-cover">
+          </div>
+          <div class="p-4 flex items-center justify-between gap-3 mt-auto">
+            <h3 class="font-extrabold text-burgundy text-base">${item.name}</h3>
+            <a href="https://wa.me/212622596128?text=${msg}" target="_blank" rel="noopener" class="bg-burgundy text-cream text-xs font-bold px-3.5 py-2 rounded-xl">
+              اطلب الآن
+            </a>
+          </div>
+        </article>
+      `;
+    }).join('');
+  </script>
+</body>
+</html>
